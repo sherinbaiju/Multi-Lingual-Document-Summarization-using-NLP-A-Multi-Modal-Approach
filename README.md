@@ -87,6 +87,3 @@ User-friendly input selection for text, image, or document workflows.
 4. Captions generated for extracted images.
 5. Outputs final summary + captions.
 
----
-
-Let me know if you'd like a **Setup Section**, **License**, or **Demo GIF section** added!
